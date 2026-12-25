@@ -1,0 +1,20 @@
+# Compiled Java class files and build output
+bin/
+*.class
+
+# Eclipse workspace metadata
+.metadata/
+
+# Temporary Office lock files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log and temporary files
+*.log
+*.tmp

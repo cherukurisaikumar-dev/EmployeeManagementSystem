@@ -1,0 +1,192 @@
+
+===== EMPLOYEE MANAGEMENT SYSTEM =====
+1. Add Employee
+2. View All Employees
+3. Search Employee by ID
+4. Update Employee Details
+5. Delete Employee
+6. Calculate Employee Salary
+7. Exit
+Enter your choice: 1
+Enter Employee ID: 101
+Enter Employee Name: Naveen
+Enter Department: IT
+Enter Designation: Developer
+Enter Basic Salary: 35000
+Select Employee Type:
+1. Permanent
+2. Contract
+Enter type: 1
+Permanent Employee added successfully.
+
+===== EMPLOYEE MANAGEMENT SYSTEM =====
+1. Add Employee
+2. View All Employees
+3. Search Employee by ID
+4. Update Employee Details
+5. Delete Employee
+6. Calculate Employee Salary
+7. Exit
+Enter your choice: 2
+
+===== EMPLOYEE DETAILS =====
+ID         Name               Department      Designation        Basic Salary    Type        
+----------------------------------------------------------------------------------------------
+101        Naveen             IT              Developer          35000.00        Permanent   
+
+===== EMPLOYEE MANAGEMENT SYSTEM =====
+1. Add Employee
+2. View All Employees
+3. Search Employee by ID
+4. Update Employee Details
+5. Delete Employee
+6. Calculate Employee Salary
+7. Exit
+Enter your choice: 1
+Enter Employee ID: 102
+Enter Employee Name: Nagesh babu
+Enter Department: IT
+Enter Designation: Trainer
+Enter Basic Salary: 150000
+Select Employee Type:
+1. Permanent
+2. Contract
+Enter type: 2
+Enter Working Hours: 10
+Enter Hourly Rate: 1500
+Contract Employee added successfully.
+
+===== EMPLOYEE MANAGEMENT SYSTEM =====
+1. Add Employee
+2. View All Employees
+3. Search Employee by ID
+4. Update Employee Details
+5. Delete Employee
+6. Calculate Employee Salary
+7. Exit
+Enter your choice: 1
+Enter Employee ID: 103
+Enter Employee Name: Revanth
+Enter Department: IT
+Enter Designation: Software Developer
+Enter Basic Salary: 50000
+Select Employee Type:
+1. Permanent
+2. Contract
+Enter type: 1
+Permanent Employee added successfully.
+
+===== EMPLOYEE MANAGEMENT SYSTEM =====
+1. Add Employee
+2. View All Employees
+3. Search Employee by ID
+4. Update Employee Details
+5. Delete Employee
+6. Calculate Employee Salary
+7. Exit
+Enter your choice: 2
+
+===== EMPLOYEE DETAILS =====
+ID         Name               Department      Designation        Basic Salary    Type        
+----------------------------------------------------------------------------------------------
+101        Naveen             IT              Developer          35000.00        Permanent   
+102        Nagesh babu        IT              Trainer            150000.00       Contract    
+103        Revanth            IT              Software Developer 50000.00        Permanent   
+
+===== EMPLOYEE MANAGEMENT SYSTEM =====
+1. Add Employee
+2. View All Employees
+3. Search Employee by ID
+4. Update Employee Details
+5. Delete Employee
+6. Calculate Employee Salary
+7. Exit
+Enter your choice: 1
+Enter Employee ID: 101
+Employee ID already exists.
+
+===== EMPLOYEE MANAGEMENT SYSTEM =====
+1. Add Employee
+2. View All Employees
+3. Search Employee by ID
+4. Update Employee Details
+5. Delete Employee
+6. Calculate Employee Salary
+7. Exit
+Enter your choice: 3
+Enter Employee ID to search: 101
+
+Employee Found!
+Employee ID: 101
+Name: Naveen
+Department: IT
+Designation: Developer
+Basic Salary: 35000.0
+
+===== EMPLOYEE MANAGEMENT SYSTEM =====
+1. Add Employee
+2. View All Employees
+3. Search Employee by ID
+4. Update Employee Details
+5. Delete Employee
+6. Calculate Employee Salary
+7. Exit
+Enter your choice: 3
+Enter Employee ID to search: 99
+Employee not found.
+
+===== EMPLOYEE MANAGEMENT SYSTEM =====
+1. Add Employee
+2. View All Employees
+3. Search Employee by ID
+4. Update Employee Details
+5. Delete Employee
+6. Calculate Employee Salary
+7. Exit
+Enter your choice: 4
+Enter Employee ID to update: 102
+
+Employee Found!
+Enter New Name: R Nagesh Babu
+Enter New Department: Manager
+Enter New Designation: Tutor
+Employee details updated successfully.
+
+===== EMPLOYEE MANAGEMENT SYSTEM =====
+1. Add Employee
+2. View All Employees
+3. Search Employee by ID
+4. Update Employee Details
+5. Delete Employee
+6. Calculate Employee Salary
+7. Exit
+Enter your choice: 6
+Enter Employee ID to calculate salary: 101
+
+===== SALARY DETAILS =====
+Employee ID: 101
+Employee Name: Naveen
+Calculated Salary: Rs. 45500.0
+
+===== EMPLOYEE MANAGEMENT SYSTEM =====
+1. Add Employee
+2. View All Employees
+3. Search Employee by ID
+4. Update Employee Details
+5. Delete Employee
+6. Calculate Employee Salary
+7. Exit
+Enter your choice: 5
+Enter Employee ID to delete: 103
+Employee deleted successfully.
+
+===== EMPLOYEE MANAGEMENT SYSTEM =====
+1. Add Employee
+2. View All Employees
+3. Search Employee by ID
+4. Update Employee Details
+5. Delete Employee
+6. Calculate Employee Salary
+7. Exit
+Enter your choice: 7
+Thank you for using Employee Management System!
